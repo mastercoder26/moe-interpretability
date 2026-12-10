@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+checkpoints/
+*.pt
+node_modules/
+results/*.png
+results/*.json
+!results/metrics.json
+!results/chart_data.json
+!results/dashboard.png
+.DS_Store
+.pytest_cache/
